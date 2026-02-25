@@ -83,6 +83,83 @@ The project follows a **modular, role-based, and scalable architecture**, design
 
 ---
 
+# 🚀 Installation & Setup Guide
+
+## 📌 Prerequisites
+
+Make sure you have installed:
+
+- Node.js (v18 or above)
+- MongoDB (Local or MongoDB Atlas)
+- Git
+- VS Code
+
+---
+
+## 🔽 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/sithira-janiya/stay_mate.git
+cd stay_mate
+```
+
+---
+
+## 📦 2️⃣ Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+### 🔐 Create `.env` File in Backend Folder
+
+Create a file named `.env` and add:
+
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+### ▶ Run Backend Server
+
+```bash
+npm start
+```
+
+Server will run on:
+
+```
+http://localhost:5000
+```
+
+---
+
+## 💻 3️⃣ Frontend Setup
+
+Open a new terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend will run on:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🧪 API Testing 
+
+- Postman to test backend APIs
+
+---
+
 ## 🎓 Project Details
 - **Academic Year:** 2nd Year – 2nd Semester  
 - **Module:** Information Technology Project (ITP)  
