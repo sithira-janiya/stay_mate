@@ -83,7 +83,7 @@ The project follows a **modular, role-based, and scalable architecture**, design
 
 ---
 
-# 🚀 Installation & Setup Guide
+## 🚀 Installation & Setup Guide
 
 ## 📌 Prerequisites
 
